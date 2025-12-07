@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/ai/magic/route": "/api/ai/magic",
+  "/create/page": "/create",
+  "/dashboard/page": "/dashboard",
+  "/favicon.ico/route": "/favicon.ico",
+  "/library/page": "/library",
+  "/magic/page": "/magic",
+  "/ocr/page": "/ocr",
+  "/page": "/",
+  "/whiteboard/[id]/page": "/whiteboard/[id]"
+}

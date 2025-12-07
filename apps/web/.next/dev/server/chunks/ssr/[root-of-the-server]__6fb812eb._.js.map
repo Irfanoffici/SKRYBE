@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///E:/GIT%20REPO/SKRYBE/apps/web/app/page.tsx"],"sourcesContent":["import LandingClient from '../components/landing/LandingClient';\n\nexport const dynamic = 'force-dynamic';\n\nexport default function LandingPage() {\n  return <LandingClient />;\n}\n"],"names":[],"mappings":";;;;;;;;;;;;;;AAEO,MAAM,UAAU;AAER,SAAS;IACtB,qBAAO,6PAAC;;;;;AACV"}}]
+}

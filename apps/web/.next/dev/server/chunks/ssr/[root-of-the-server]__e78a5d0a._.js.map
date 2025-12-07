@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 26, "column": 0}, "map": {"version":3,"sources":["file:///E:/GIT%20REPO/SKRYBE/apps/web/app/magic/page.tsx"],"sourcesContent":["import MagicClient from '../../components/magic/MagicClient';\r\n\r\nexport const dynamic = 'force-dynamic';\r\n\r\nexport default function MagicAssistPage() {\r\n    return <MagicClient />;\r\n}\r\n"],"names":[],"mappings":";;;;;;;;;;;;;;AAEO,MAAM,UAAU;AAER,SAAS;IACpB,qBAAO,6PAAC;;;;;AACZ"}}]
+}

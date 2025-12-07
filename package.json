@@ -1,0 +1,24 @@
+{
+  "name": "skrybe",
+  "version": "1.0.0",
+  "description": "AI-assisted handwritten academic notes generator with OCR and Magic Assist",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix ./apps/api run start:dev\" \"npm --prefix ./apps/web run dev\"",
+    "build": "npm --prefix ./apps/api run build && npm --prefix ./apps/web run build",
+    "start": "node apps/api/dist/main.js"
+  },
+  "keywords": [
+    "notes",
+    "handwriting",
+    "ai",
+    "ocr",
+    "firestore",
+    "next.js"
+  ],
+  "author": "",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*"
+  ]
+}

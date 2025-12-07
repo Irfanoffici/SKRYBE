@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/ai/magic/route": "app/api/ai/magic/route.js",
+  "/create/page": "app/create/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/library/page": "app/library/page.js",
+  "/magic/page": "app/magic/page.js",
+  "/ocr/page": "app/ocr/page.js",
+  "/page": "app/page.js",
+  "/whiteboard/[id]/page": "app/whiteboard/[id]/page.js"
+}

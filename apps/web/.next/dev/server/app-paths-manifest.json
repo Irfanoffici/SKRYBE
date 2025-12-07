@@ -1,0 +1,5 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/magic/page": "app/magic/page.js",
+  "/whiteboard/[id]/page": "app/whiteboard/[id]/page.js"
+}

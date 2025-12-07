@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///E:/GIT%20REPO/SKRYBE/apps/web/lib/supabase.ts"],"sourcesContent":["import { createBrowserClient } from '@supabase/ssr'\r\n\r\nexport const createClient = () =>\r\n    createBrowserClient(\r\n        process.env.NEXT_PUBLIC_SUPABASE_URL!,\r\n        process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY!\r\n    )\r\n"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEO,MAAM,eAAe,IACxB,IAAA,iMAAmB"}}]
+}
